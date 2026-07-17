@@ -23,7 +23,7 @@ try {
   const rows = Array.isArray(resultData) ? resultData : [];
 
   ctx.render(
-    <Card size="small" title={ctx.t(String(ctx.settings?.title || 'Recent records'))}>
+    <Card size="small" title={ctx.t(String('Recent records111'))}>
       {rows.length ? (
         <List
           size="small"
