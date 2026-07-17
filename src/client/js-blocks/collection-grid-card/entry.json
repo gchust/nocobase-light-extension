@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "key": "collection-grid-card",
+  "title": "Grid card",
+  "description": "A lightweight Ant Design grid card with collection binding, field management, responsive columns, pagination, sorting, refresh, and FlowModel persistence.",
+  "category": "examples",
+  "tags": ["JS Block", "Collection", "Grid card", "Ant Design"],
+  "sort": 50,
+  "settings": {
+    "title": { "type": "string", "title": "Title", "default": "", "x-component": "Input" },
+    "dataSourceKey": { "type": "string", "title": "Data source", "default": "main", "required": true, "x-component": "DataSourceSelect" },
+    "collectionName": { "type": "string", "title": "Collection", "x-component": "CollectionSelect", "x-component-props": { "dataSourceField": "dataSourceKey" } },
+    "pageSize": { "type": "integer", "title": "Page size", "default": 12, "minimum": 4, "maximum": 200, "x-component": "InputNumber" },
+    "columns": { "type": "integer", "title": "Columns", "default": 3, "minimum": 1, "maximum": 6, "x-component": "InputNumber" },
+    "maxInitialFields": { "type": "integer", "title": "Initial visible fields", "default": 5, "minimum": 1, "maximum": 20, "x-component": "InputNumber" },
+    "showFieldManager": { "type": "boolean", "title": "Show field manager", "default": true, "x-component": "Switch" },
+    "sortField": { "type": "string", "title": "Sort field", "x-component": "CollectionFieldSelect", "x-component-props": { "dataSourceField": "dataSourceKey", "collectionField": "collectionName" } },
+    "sortDirection": { "type": "string", "title": "Sort direction", "default": "asc", "enum": ["asc", "desc"], "x-component": "Radio.Group" },
+    "emptyText": { "type": "string", "title": "Empty text", "default": "No data", "x-component": "Input" },
+    "fields": {
+      "type": "array",
+      "title": "Saved fields",
+      "default": [],
+      "items": {
+        "type": "object",
+        "required": ["field", "visible"],
+        "properties": {
+          "field": { "type": "string" },
+          "scope": { "type": "string" },
+          "visible": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

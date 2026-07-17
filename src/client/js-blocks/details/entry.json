@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "key": "details",
+  "title": "Details",
+  "description": "A lightweight Ant Design details block for one collection record with field selection and FlowModel persistence.",
+  "category": "examples",
+  "tags": ["JS Block", "Collection", "Details", "Ant Design"],
+  "sort": 60,
+  "settings": {
+    "title": { "type": "string", "title": "Title", "default": "", "x-component": "Input" },
+    "dataSourceKey": { "type": "string", "title": "Data source", "default": "main", "required": true, "x-component": "DataSourceSelect" },
+    "collectionName": { "type": "string", "title": "Collection", "x-component": "CollectionSelect", "x-component-props": { "dataSourceField": "dataSourceKey" } },
+    "recordId": { "type": "string", "title": "Record ID", "description": "Optional when the block is rendered in a record context.", "x-component": "Input" },
+    "columns": { "type": "integer", "title": "Details columns", "default": 2, "minimum": 1, "maximum": 4, "x-component": "InputNumber" },
+    "maxInitialFields": { "type": "integer", "title": "Initial visible fields", "default": 10, "minimum": 1, "maximum": 40, "x-component": "InputNumber" },
+    "showFieldManager": { "type": "boolean", "title": "Show field manager", "default": true, "x-component": "Switch" },
+    "emptyText": { "type": "string", "title": "Empty text", "default": "No data", "x-component": "Input" },
+    "fields": {
+      "type": "array",
+      "title": "Saved fields",
+      "default": [],
+      "items": {
+        "type": "object",
+        "required": ["field", "visible"],
+        "properties": {
+          "field": { "type": "string" },
+          "scope": { "type": "string" },
+          "visible": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

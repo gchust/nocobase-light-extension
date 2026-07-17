@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "key": "selection-tools",
+  "title": "Selection tools",
+  "description": "Custom action item with buttons for inspecting selected rows and refreshing data.",
+  "category": "js-item",
+  "tags": ["JS Item", "Action bar"],
+  "sort": 20,
+  "settings": {
+    "inspectLabel": { "type": "string", "title": "Inspect label", "default": "Inspect selection", "x-component": "Input" },
+    "refreshLabel": { "type": "string", "title": "Refresh label", "default": "Refresh", "x-component": "Input" },
+    "noSelectionMessage": { "type": "string", "title": "No selection message", "default": "Please select records", "x-component": "Input" },
+    "refreshedMessage": { "type": "string", "title": "Refreshed message", "default": "Resource refreshed", "x-component": "Input" }
+  }
+}

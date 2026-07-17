@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "key": "form-total-preview",
+  "title": "Form total preview",
+  "description": "Standalone form item that previews quantity multiplied by unit price.",
+  "category": "js-item",
+  "tags": ["JS Item", "Form"],
+  "sort": 10,
+  "settings": {
+    "quantityField": { "type": "string", "title": "Quantity field", "default": "quantity", "required": true, "x-component": "Input" },
+    "unitPriceField": { "type": "string", "title": "Unit price field", "default": "unitPrice", "required": true, "x-component": "Input" },
+    "currency": { "type": "string", "title": "Currency", "default": "USD", "x-component": "Input" },
+    "precision": { "type": "integer", "title": "Precision", "default": 2, "minimum": 0, "maximum": 6, "x-component": "InputNumber" },
+    "hideWhenEmpty": { "type": "boolean", "title": "Hide when empty", "default": false, "x-component": "Switch" }
+  }
+}

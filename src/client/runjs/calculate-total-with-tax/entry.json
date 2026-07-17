@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "key": "calculate-total-with-tax",
+  "title": "Calculate total with tax",
+  "description": "Value-return RunJS that adds a configurable tax-rate field to a subtotal.",
+  "category": "runjs",
+  "tags": ["RunJS", "Form value"],
+  "sort": 20,
+  "settings": {
+    "subtotalField": { "type": "string", "title": "Subtotal field", "default": "subtotal", "required": true, "x-component": "Input" },
+    "taxRateField": { "type": "string", "title": "Tax rate field", "default": "taxRate", "required": true, "x-component": "Input" },
+    "precision": { "type": "integer", "title": "Precision", "default": 2, "minimum": 0, "maximum": 6, "x-component": "InputNumber" }
+  }
+}

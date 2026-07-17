@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "key": "refresh-data",
+  "title": "Refresh data",
+  "description": "Refreshes the current resource and optionally shows a success message.",
+  "category": "examples",
+  "tags": ["JS Action", "Resource"],
+  "sort": 10,
+  "settings": {
+    "successMessage": { "type": "string", "title": "Success message", "default": "Resource refreshed", "x-component": "Input" },
+    "unavailableMessage": { "type": "string", "title": "Unavailable message", "default": "No resource to refresh", "x-component": "Input" },
+    "notifySuccess": { "type": "boolean", "title": "Notify on success", "default": true, "x-component": "Switch" }
+  }
+}

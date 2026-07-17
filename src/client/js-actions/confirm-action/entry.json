@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "key": "confirm-action",
+  "title": "Confirm action",
+  "description": "Shows a configurable confirmation dialog before running an action.",
+  "category": "examples",
+  "tags": ["JS Action", "Confirmation"],
+  "sort": 20,
+  "settings": {
+    "title": { "type": "string", "title": "Dialog title", "default": "Confirm action", "required": true, "x-component": "Input" },
+    "content": { "type": "string", "title": "Dialog content", "default": "Continue with this action?", "x-component": "Input.TextArea" },
+    "confirmText": { "type": "string", "title": "Confirm text", "default": "Continue", "x-component": "Input" },
+    "cancelText": { "type": "string", "title": "Cancel text", "default": "Cancel", "x-component": "Input" },
+    "successMessage": { "type": "string", "title": "Success message", "default": "Action confirmed", "x-component": "Input" }
+  }
+}

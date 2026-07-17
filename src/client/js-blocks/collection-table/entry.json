@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "key": "collection-table",
+  "title": "Table",
+  "description": "A lightweight Ant Design table with collection binding, column management, remote sorting, pagination, drag-to-reorder columns, resize handles, and FlowModel persistence.",
+  "category": "examples",
+  "tags": ["JS Block", "Collection", "Table", "Ant Design"],
+  "sort": 30,
+  "settings": {
+    "title": { "type": "string", "title": "Title", "default": "", "x-component": "Input" },
+    "dataSourceKey": { "type": "string", "title": "Data source", "default": "main", "required": true, "x-component": "DataSourceSelect" },
+    "collectionName": { "type": "string", "title": "Collection", "x-component": "CollectionSelect", "x-component-props": { "dataSourceField": "dataSourceKey" } },
+    "pageSize": { "type": "integer", "title": "Page size", "default": 20, "minimum": 5, "maximum": 200, "x-component": "InputNumber" },
+    "height": { "type": "integer", "title": "Table height", "default": 480, "minimum": 240, "maximum": 1200, "x-component": "InputNumber" },
+    "maxInitialColumns": { "type": "integer", "title": "Initial visible columns", "default": 8, "minimum": 1, "maximum": 20, "x-component": "InputNumber" },
+    "showColumnManager": { "type": "boolean", "title": "Show column manager", "default": true, "x-component": "Switch" },
+    "emptyText": { "type": "string", "title": "Empty text", "default": "No data", "x-component": "Input" },
+    "columns": {
+      "type": "array",
+      "title": "Saved columns",
+      "default": [],
+      "items": {
+        "type": "object",
+        "required": ["field", "width", "visible", "formatter"],
+        "properties": {
+          "field": { "type": "string" },
+          "scope": { "type": "string" },
+          "title": { "type": "string" },
+          "width": { "type": "integer", "minimum": 60, "maximum": 1000 },
+          "visible": { "type": "boolean" },
+          "formatter": { "type": "string", "enum": ["auto", "text", "number", "date", "boolean", "relation", "json"] }
+        }
+      }
+    },
+    "sort": {
+      "type": "array",
+      "title": "Saved sorting",
+      "default": [],
+      "items": {
+        "type": "object",
+        "required": ["field", "dir"],
+        "properties": {
+          "field": { "type": "string" },
+          "dir": { "type": "string", "enum": ["asc", "desc"] },
+          "scope": { "type": "string" }
+        }
+      }
+    }
+  }
+}

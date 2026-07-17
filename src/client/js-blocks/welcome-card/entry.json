@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "key": "welcome-card",
+  "title": "Welcome card",
+  "description": "Configurable welcome card with a timestamp and accent color.",
+  "category": "examples",
+  "tags": ["JS Block", "Ant Design"],
+  "sort": 10,
+  "settings": {
+    "title": { "type": "string", "title": "Title", "default": "Welcome", "required": true, "x-component": "Input" },
+    "description": { "type": "string", "title": "Description", "default": "Build reusable UI with light extensions.", "x-component": "Input.TextArea" },
+    "accentColor": { "type": "string", "title": "Accent color", "default": "#1677ff", "x-component": "ColorPicker" },
+    "showTimestamp": { "type": "boolean", "title": "Show timestamp", "default": true, "x-component": "Switch" }
+  }
+}

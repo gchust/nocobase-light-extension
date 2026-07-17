@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "key": "record-summary-column",
+  "title": "Record summary column",
+  "description": "Standalone JS Column that combines two configurable fields into one compact summary.",
+  "category": "js-column",
+  "tags": ["JS Column", "Table"],
+  "sort": 40,
+  "settings": {
+    "primaryField": { "type": "string", "title": "Primary field", "default": "title", "required": true, "x-component": "Input" },
+    "secondaryField": { "type": "string", "title": "Secondary field", "default": "name", "x-component": "Input" },
+    "separator": { "type": "string", "title": "Separator", "default": " · ", "x-component": "Input" },
+    "emptyText": { "type": "string", "title": "Empty text", "default": "-", "x-component": "Input" }
+  }
+}

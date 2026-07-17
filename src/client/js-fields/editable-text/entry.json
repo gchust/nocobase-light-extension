@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "key": "editable-text",
+  "title": "Editable text",
+  "description": "Renders an editable input and writes changes through ctx.setValue().",
+  "category": "js-field",
+  "tags": ["JS Field", "Form"],
+  "sort": 20,
+  "settings": {
+    "placeholder": { "type": "string", "title": "Placeholder", "default": "Enter a value", "x-component": "Input" },
+    "maxLength": { "type": "integer", "title": "Maximum length", "default": 80, "minimum": 1, "maximum": 500, "x-component": "InputNumber" },
+    "allowClear": { "type": "boolean", "title": "Allow clear", "default": true, "x-component": "Switch" },
+    "trimOnBlur": { "type": "boolean", "title": "Trim on blur", "default": true, "x-component": "Switch" }
+  }
+}

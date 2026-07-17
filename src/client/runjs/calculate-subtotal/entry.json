@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "key": "calculate-subtotal",
+  "title": "Calculate subtotal",
+  "description": "Value-return RunJS that multiplies two configurable form fields.",
+  "category": "runjs",
+  "tags": ["RunJS", "Form value"],
+  "sort": 10,
+  "settings": {
+    "quantityField": { "type": "string", "title": "Quantity field", "default": "quantity", "required": true, "x-component": "Input" },
+    "unitPriceField": { "type": "string", "title": "Unit price field", "default": "unitPrice", "required": true, "x-component": "Input" },
+    "precision": { "type": "integer", "title": "Precision", "default": 2, "minimum": 0, "maximum": 6, "x-component": "InputNumber" }
+  }
+}

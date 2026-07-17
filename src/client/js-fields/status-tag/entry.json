@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "key": "status-tag",
+  "title": "Status tag",
+  "description": "Renders a bound field value as a configurable Ant Design tag.",
+  "category": "js-field",
+  "tags": ["JS Field", "Display"],
+  "sort": 10,
+  "settings": {
+    "activeValue": { "type": "string", "title": "Active value", "default": "active", "x-component": "Input" },
+    "warningValue": { "type": "string", "title": "Warning value", "default": "pending", "x-component": "Input" },
+    "activeColor": { "type": "string", "title": "Active color", "default": "#52c41a", "x-component": "ColorPicker" },
+    "warningColor": { "type": "string", "title": "Warning color", "default": "#faad14", "x-component": "ColorPicker" },
+    "fallbackColor": { "type": "string", "title": "Fallback color", "default": "#8c8c8c", "x-component": "ColorPicker" },
+    "emptyText": { "type": "string", "title": "Empty text", "default": "Unknown", "x-component": "Input" }
+  }
+}
